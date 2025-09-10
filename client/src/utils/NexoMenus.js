@@ -29,6 +29,12 @@ const NexoMenus = [
   {
     name: "Product Range",
     url: "/product-range",
+    subMenu: [
+      {
+        name: "Agriculture Equipment",
+        url: "/agriculture-equipment"
+      },
+    ]
   },
   {
     name: "Fasteners Division",
