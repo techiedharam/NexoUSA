@@ -127,7 +127,6 @@ export const products = [
         "/assets/agricultureProducts/prod4/p4.2.png",
         "/assets/agricultureProducts/prod4/p4.3.png",
         "/assets/agricultureProducts/prod4/p4.4.png",
-        "/assets/agricultureProducts/prod4/p4.5.png"
       ]
     },
     {
